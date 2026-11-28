@@ -1,16 +1,15 @@
-1. Patundshmëri
+# Patundshmëri
 
 Projekti për lëndën Zhvillimi dhe dizajni në web, Faza 1.
 
-Faqe për patundshmëri e cila do shërbej për browsing të banesave,
-shtepive, lokaleve dhe pronave të tjera në shitje apo me qira në Kosove.
+Faqe për patundshmëri e cila do shërbej për browsing të banesave, shtëpive, lokaleve dhe pronave të tjera në shitje apo me qira në Kosovë.
 
-2. Grupi
+## Grupi
 
 1. anidsadiku4
 2. orgessg321
 
-3. Faqet
+## Faqet
 
 1. Ballina (index.html)
 2. Pronat (prona.html)
@@ -18,6 +17,6 @@ shtepive, lokaleve dhe pronave të tjera në shitje apo me qira në Kosove.
 4. Login (login.html)
 5. Register (register.html)
 
-4. Teknologjitë
+## Teknologjitë
 
 HTML, CSS (Flexbox, Media Queries) dhe JavaScript.
