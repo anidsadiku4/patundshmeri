@@ -152,3 +152,71 @@ p {
 .btn-block {
   width: 100%;
 }
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.card {
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 24px;
+}
+
+.card-body h3 {
+  margin: 0;
+}
+
+.card-location {
+  margin: 0;
+  color: var(--gray);
+}
+
+.card-features {
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+  color: var(--gray);
+}
+
+.badge {
+  align-self: flex-start;
+  padding: 3px 12px;
+  border-radius: 20px;
+  background-color: var(--bg);
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.badge-rent {
+  background-color: #fbeccc;
+}
+
+.price {
+  margin: auto 0 0;
+  padding-top: 8px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary);
+}
