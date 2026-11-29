@@ -43,6 +43,43 @@
     <div class="container listings-layout">
       <aside class="filters">
         <h2>Filtro</h2>
+        <form class="filter-form" id="filter-form">
+          <div class="form-group">
+            <label for="lloji">Lloji</label>
+            <select id="lloji" name="lloji">
+              <option value="">Të gjitha</option>
+              <option value="banese">Banesë</option>
+              <option value="shtepi">Shtëpi</option>
+              <option value="vile">Vilë</option>
+              <option value="lokal">Lokal</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="qyteti">Qyteti</label>
+            <select id="qyteti" name="qyteti">
+              <option value="">Të gjitha</option>
+              <option value="prishtine">Prishtinë</option>
+              <option value="prizren">Prizren</option>
+              <option value="peje">Pejë</option>
+              <option value="ferizaj">Ferizaj</option>
+            </select>
+          </div>
+
+          <fieldset class="form-group">
+            <legend>Oferta</legend>
+            <label class="radio"><input type="radio" name="oferta" value="" checked> Të gjitha</label>
+            <label class="radio"><input type="radio" name="oferta" value="shitje"> Në shitje</label>
+            <label class="radio"><input type="radio" name="oferta" value="qira"> Me qira</label>
+          </fieldset>
+
+          <div class="form-group">
+            <label for="cmimi">Çmimi maksimal (€)</label>
+            <input type="number" id="cmimi" name="cmimi" min="0" placeholder="p.sh. 100000">
+          </div>
+
+          <button type="submit" class="btn btn-secondary btn-block">Kërko</button>
+        </form>
       </aside>
 
       <section class="listings">
