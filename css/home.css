@@ -13,6 +13,7 @@
 }
 
 .hero p {
+  max-width: 540px;
   font-size: 20px;
   color: rgba(255, 255, 255, 0.85);
 }
@@ -21,6 +22,10 @@
   display: flex;
   gap: 16px;
   margin-top: 24px;
+}
+
+.hero-buttons .btn {
+  min-width: 160px;
 }
 
 .btn-light {
