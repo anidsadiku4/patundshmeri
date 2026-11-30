@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kyçu | Çelësi</title>
+  <meta name="description" content="Kyçuni në llogarinë tuaj në Çelësi.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/forms.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Çelësi</a>
+
+      <nav class="main-nav" aria-label="Menyja kryesore">
+        <ul class="nav-links">
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="prona.html">Pronat</a></li>
+          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+        </ul>
+        <div class="nav-auth">
+          <a href="login.html" class="btn btn-outline btn-sm">Kyçu</a>
+          <a href="register.html" class="btn btn-primary btn-sm">Regjistrohu</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-page">
+    <div class="container auth-container">
+      <aside class="auth-side">
+        <h2>Mirë se vini përsëri</h2>
+        <p>Kyçuni për të ruajtur pronat që ju pëlqejnë dhe për të kontaktuar agjentët tanë.</p>
+      </aside>
+
+      <section class="auth-box">
+        <h1>Kyçu</h1>
+        <form id="login-form" class="form" novalidate>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="emri@shembull.com">
+            <small class="error"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Fjalëkalimi</label>
+            <div class="password-field">
+              <input type="password" id="password" name="password" placeholder="Shkruani fjalëkalimin">
+            </div>
+            <small class="error"></small>
+          </div>
+
+          <div class="form-row">
+            <label class="checkbox"><input type="checkbox" name="remember"> Më mbaj mend</label>
+            <a href="#">Keni harruar fjalëkalimin?</a>
+          </div>
+
+          <button type="submit" class="btn btn-secondary btn-block">Kyçu</button>
+          <p class="form-message"></p>
+        </form>
+
+        <p class="auth-switch">Nuk keni llogari? <a href="register.html">Regjistrohu</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <section class="footer-col footer-about">
+        <a href="index.html" class="logo logo-light">Çelësi</a>
+        <p>Pronat në shitje dhe me qira në Kosovë, të verifikuara nga agjentët tanë.</p>
+      </section>
+
+      <section class="footer-col">
+        <h3>Faqet</h3>
+        <ul>
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="prona.html">Pronat</a></li>
+          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+        </ul>
+      </section>
+
+      <section class="footer-col">
+        <h3>Llogaria</h3>
+        <ul>
+          <li><a href="login.html">Kyçu</a></li>
+          <li><a href="register.html">Regjistrohu</a></li>
+        </ul>
+      </section>
+
+      <section class="footer-col">
+        <h3>Kontakti</h3>
+        <address>
+          Rr. Agim Ramadani, Prishtinë<br>
+          <a href="tel:+38344123456">+383 44 123 456</a><br>
+          <a href="mailto:info@celesi.com">info@celesi.com</a>
+        </address>
+      </section>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Çelësi. Projekt studentor.</p>
+    </div>
+  </footer>
+
+  <script src="js/forms.js"></script>
+</body>
+</html>
