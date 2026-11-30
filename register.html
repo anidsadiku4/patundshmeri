@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regjistrohu | Çelësi</title>
+  <meta name="description" content="Krijoni një llogari të re në Çelësi.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/forms.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Çelësi</a>
+
+      <nav class="main-nav" aria-label="Menyja kryesore">
+        <ul class="nav-links">
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="prona.html">Pronat</a></li>
+          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+        </ul>
+        <div class="nav-auth">
+          <a href="login.html" class="btn btn-outline btn-sm">Kyçu</a>
+          <a href="register.html" class="btn btn-primary btn-sm">Regjistrohu</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-page">
+    <div class="container auth-container">
+      <aside class="auth-side">
+        <h2>Krijoni llogarinë tuaj</h2>
+        <p>Me një llogari mund të ruani pronat, të merrni njoftime për prona të reja dhe të publikoni pronën tuaj.</p>
+      </aside>
+
+      <section class="auth-box">
+        <h1>Regjistrohu</h1>
+        <form id="register-form" class="form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="emri">Emri</label>
+              <input type="text" id="emri" name="emri" placeholder="Emri">
+              <small class="error"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="mbiemri">Mbiemri</label>
+              <input type="text" id="mbiemri" name="mbiemri" placeholder="Mbiemri">
+              <small class="error"></small>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="emri@shembull.com">
+            <small class="error"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="telefoni">Telefoni</label>
+            <input type="tel" id="telefoni" name="telefoni" placeholder="+383 44 123 456">
+            <small class="error"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="qyteti">Qyteti</label>
+            <select id="qyteti" name="qyteti">
+              <option value="">Zgjidhni qytetin</option>
+              <option value="prishtine">Prishtinë</option>
+              <option value="prizren">Prizren</option>
+              <option value="peje">Pejë</option>
+              <option value="ferizaj">Ferizaj</option>
+              <option value="gjakove">Gjakovë</option>
+              <option value="gjilan">Gjilan</option>
+              <option value="mitrovice">Mitrovicë</option>
+            </select>
+            <small class="error"></small>
+          </div>
+
+          <fieldset class="form-group">
+            <legend>Jam</legend>
+            <div class="options">
+              <label class="radio"><input type="radio" name="roli" value="bleres"> Blerës</label>
+              <label class="radio"><input type="radio" name="roli" value="qiramarres"> Qiramarrës</label>
+              <label class="radio"><input type="radio" name="roli" value="pronar"> Pronar / Shitës</label>
+            </div>
+            <small class="error"></small>
+          </fieldset>
+
+          <fieldset class="form-group">
+            <legend>Më interesojnë</legend>
+            <div class="options">
+              <label class="checkbox"><input type="checkbox" name="interesi" value="banesa"> Banesa</label>
+              <label class="checkbox"><input type="checkbox" name="interesi" value="shtepi"> Shtëpi</label>
+              <label class="checkbox"><input type="checkbox" name="interesi" value="lokale"> Lokale</label>
+            </div>
+          </fieldset>
+
+          <div class="form-group">
+            <label for="password">Fjalëkalimi</label>
+            <div class="password-field">
+              <input type="password" id="password" name="password" placeholder="Të paktën 8 karaktere">
+            </div>
+            <small class="error"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="konfirmo">Konfirmo fjalëkalimin</label>
+            <div class="password-field">
+              <input type="password" id="konfirmo" name="konfirmo" placeholder="Shkruani përsëri fjalëkalimin">
+            </div>
+            <small class="error"></small>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox"><input type="checkbox" id="kushtet" name="kushtet"> Pajtohem me kushtet e përdorimit</label>
+            <small class="error"></small>
+          </div>
+
+          <button type="submit" class="btn btn-secondary btn-block">Krijo llogarinë</button>
+          <p class="form-message"></p>
+        </form>
+
+        <p class="auth-switch">Keni llogari? <a href="login.html">Kyçu</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <section class="footer-col footer-about">
+        <a href="index.html" class="logo logo-light">Çelësi</a>
+        <p>Pronat në shitje dhe me qira në Kosovë, të verifikuara nga agjentët tanë.</p>
+      </section>
+
+      <section class="footer-col">
+        <h3>Faqet</h3>
+        <ul>
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="prona.html">Pronat</a></li>
+          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+        </ul>
+      </section>
+
+      <section class="footer-col">
+        <h3>Llogaria</h3>
+        <ul>
+          <li><a href="login.html">Kyçu</a></li>
+          <li><a href="register.html">Regjistrohu</a></li>
+        </ul>
+      </section>
+
+      <section class="footer-col">
+        <h3>Kontakti</h3>
+        <address>
+          Rr. Agim Ramadani, Prishtinë<br>
+          <a href="tel:+38344123456">+383 44 123 456</a><br>
+          <a href="mailto:info@celesi.com">info@celesi.com</a>
+        </address>
+      </section>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Çelësi. Projekt studentor.</p>
+    </div>
+  </footer>
+
+  <script src="js/forms.js"></script>
+</body>
+</html>
