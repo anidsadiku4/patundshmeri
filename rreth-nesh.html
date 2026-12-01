@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rreth nesh | Çelësi</title>
+  <meta name="description" content="Kush jemi dhe si të na kontaktoni.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Çelësi</a>
+
+      <nav class="main-nav" aria-label="Menyja kryesore">
+        <ul class="nav-links">
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="prona.html">Pronat</a></li>
+          <li><a href="rreth-nesh.html" class="active" aria-current="page">Rreth nesh</a></li>
+        </ul>
+        <div class="nav-auth">
+          <a href="login.html" class="btn btn-outline btn-sm">Kyçu</a>
+          <a href="register.html" class="btn btn-primary btn-sm">Regjistrohu</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="about-head">
+      <div class="container">
+        <h1>Rreth nesh</h1>
+        <p class="text-muted">Njihuni me ekipin që ju ndihmon të gjeni pronën e duhur.</p>
+      </div>
+    </section>
+
+    <section class="section about-intro-section">
+      <div class="container about-intro">
+        <article class="about-text">
+          <h2>Kush jemi</h2>
+          <p>Çelësi është themeluar në Prishtinë me qëllim që gjetja e një shtëpie të jetë më e lehtë. Bashkojmë blerësit, qiramarrësit dhe pronarët në një vend, me informata të qarta për çdo pronë.</p>
+          <p>Agjentët tanë njohin mirë tregun në Prishtinë, Prizren, Pejë, Ferizaj dhe qytetet tjera të Kosovës.</p>
+          <div class="stats">
+            <div class="stat">
+              <strong>120+</strong>
+              <span>Prona aktive</span>
+            </div>
+            <div class="stat">
+              <strong>7</strong>
+              <span>Qytete</span>
+            </div>
+            <div class="stat">
+              <strong>300+</strong>
+              <span>Klientë të kënaqur</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&q=80" alt="Zyra e Çelësit">
+        </div>
+      </div>
+    </section>
+
+    <section class="section values">
+      <div class="container">
+        <div class="section-head">
+          <h2>Pse të na zgjidhni</h2>
+        </div>
+
+        <div class="values-list">
+          <article class="value">
+            <h3>Prona të verifikuara</h3>
+            <p>Çdo pronë kontrollohet nga agjentët tanë para se të publikohet në faqe.</p>
+          </article>
+
+          <article class="value">
+            <h3>Çmime transparente</h3>
+            <p>Çmimi që shihni është çmimi real, pa tarifa të fshehura.</p>
+          </article>
+
+          <article class="value">
+            <h3>Ndihmë deri në fund</h3>
+            <p>Ju ndihmojmë nga vizita e parë deri te nënshkrimi i kontratës.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact">
+        <aside class="contact-info">
+          <h2>Na kontaktoni</h2>
+          <ul>
+            <li><strong>Adresa</strong> Rr. Agim Ramadani, Prishtinë</li>
+            <li><strong>Telefoni</strong> +383 44 123 456</li>
+            <li><strong>Email</strong> info@celesi.com</li>
+            <li><strong>Orari</strong> E hënë - E premte, 09:00 - 17:00</li>
+          </ul>
+        </aside>
+
+        <form class="contact-form">
+          <div class="row">
+            <div class="field">
+              <label for="emri">Emri</label>
+              <input type="text" id="emri" name="emri" required>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="tema">Tema</label>
+            <select id="tema" name="tema">
+              <option value="blerje">Dua të blej pronë</option>
+              <option value="qira">Dua të marr me qira</option>
+              <option value="shitje">Dua të shes pronën time</option>
+              <option value="tjeter">Tjetër</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="mesazhi">Mesazhi</label>
+            <textarea id="mesazhi" name="mesazhi" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-secondary">Dërgo mesazhin</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <section class="footer-col footer-about">
+        <a href="index.html" class="logo logo-light">Çelësi</a>
+        <p>Pronat në shitje dhe me qira në Kosovë, të verifikuara nga agjentët tanë.</p>
+      </section>
+
+      <section class="footer-col">
+        <h3>Faqet</h3>
+        <ul>
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="prona.html">Pronat</a></li>
+          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+        </ul>
+      </section>
+
+      <section class="footer-col">
+        <h3>Llogaria</h3>
+        <ul>
+          <li><a href="login.html">Kyçu</a></li>
+          <li><a href="register.html">Regjistrohu</a></li>
+        </ul>
+      </section>
+
+      <section class="footer-col">
+        <h3>Kontakti</h3>
+        <address>
+          Rr. Agim Ramadani, Prishtinë<br>
+          <a href="tel:+38344123456">+383 44 123 456</a><br>
+          <a href="mailto:info@celesi.com">info@celesi.com</a>
+        </address>
+      </section>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Çelësi. Projekt studentor.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
