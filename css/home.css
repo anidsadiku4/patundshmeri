@@ -1,18 +1,42 @@
-.hero {
+.slider {
+  position: relative;
+  overflow: hidden;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.6s ease;
+}
+
+.slide {
+  flex: 0 0 100%;
   display: flex;
   align-items: center;
   min-height: 520px;
-  background-image: linear-gradient(rgba(18, 52, 59, 0.8), rgba(18, 52, 59, 0.4)), url("https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600&q=80");
   background-size: cover;
   background-position: center;
 }
 
-.hero h1 {
+.slide-1 {
+  background-image: linear-gradient(rgba(18, 52, 59, 0.8), rgba(18, 52, 59, 0.4)), url("https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600&q=80");
+}
+
+.slide-2 {
+  background-image: linear-gradient(rgba(18, 52, 59, 0.8), rgba(18, 52, 59, 0.4)), url("https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1600&q=80");
+}
+
+.slide-3 {
+  background-image: linear-gradient(rgba(18, 52, 59, 0.8), rgba(18, 52, 59, 0.4)), url("https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1600&q=80");
+}
+
+.slide h1,
+.slide h2 {
   max-width: 620px;
+  font-size: 46px;
   color: #fff;
 }
 
-.hero p {
+.slide p {
   max-width: 540px;
   font-size: 20px;
   color: rgba(255, 255, 255, 0.85);
@@ -36,4 +60,59 @@
 .btn-light:hover {
   background-color: #fff;
   color: var(--primary);
+}
+
+.slider-btn {
+  position: absolute;
+  bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.slider-btn:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+.prev {
+  right: 84px;
+}
+
+.next {
+  right: 24px;
+}
+
+.slider-dots {
+  position: absolute;
+  bottom: 42px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  padding: 0;
+  border: none;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.dot.active {
+  width: 28px;
+  background-color: var(--accent);
 }
