@@ -4,6 +4,8 @@ Projekti për lëndën Zhvillimi dhe dizajni në web, Faza 1.
 
 Faqe për patundshmëri e cila do sherbej për browsing të banesave, shtëpive, lokaleve dhe pronave të tjera në shitje apo me qira në Kosov.
 
+Repozitori: https://github.com/anidsadiku4/patundshmeri
+
 ## Ekipa
 
 1. anidsadiku4
