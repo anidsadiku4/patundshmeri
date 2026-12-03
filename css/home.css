@@ -116,3 +116,50 @@
   width: 28px;
   background-color: var(--accent);
 }
+
+@media (max-width: 900px) {
+  .slide {
+    min-height: 440px;
+  }
+}
+
+@media (max-width: 600px) {
+  .slide {
+    padding: 32px 0 80px;
+  }
+
+  .slide h1,
+  .slide h2 {
+    font-size: 32px;
+  }
+
+  .slide p {
+    font-size: 17px;
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+  }
+
+  .slider-btn {
+    bottom: 16px;
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .prev {
+    right: 64px;
+  }
+
+  .next {
+    right: 16px;
+  }
+
+  .slider-dots {
+    bottom: 30px;
+    left: 16px;
+    justify-content: flex-start;
+  }
+}
+   
