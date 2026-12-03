@@ -146,6 +146,20 @@
   color: var(--primary);
 }
 
+.error:empty {
+  display: none;
+}
+
+.form input,
+.form select {
+  transition: border-color 0.2s;
+}
+
+.form-group.invalid input:focus,
+.form-group.invalid select:focus {
+  border-color: #b42318;
+}
+
 @media (max-width: 800px) {
   .auth-side {
     display: none;
