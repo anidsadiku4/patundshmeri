@@ -49,6 +49,7 @@
 
 .nav-links a {
   display: flex;
+  white-space: nowrap;
   padding: 8px 0;
   font-weight: 600;
   text-decoration: none;
@@ -149,6 +150,14 @@
 }
 
 @media (max-width: 600px) {
+  .site-header {
+    position: static;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+
   .main-nav {
     flex-direction: column;
     align-items: stretch;
