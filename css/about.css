@@ -150,3 +150,43 @@
 .contact-form .btn {
   align-self: flex-start;
 }
+
+@media (max-width: 900px) {
+  .about-intro {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 32px;
+  }
+
+  .contact {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .contact-info {
+    flex: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-head {
+    padding: 32px 0 0;
+  }
+
+  .about-image img {
+    height: 240px;
+  }
+
+  .stats {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .contact-form {
+    padding: 24px;
+  }
+
+  .contact-form .row {
+    flex-direction: column;
+  }
+}
